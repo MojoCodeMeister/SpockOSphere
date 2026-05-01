@@ -1,0 +1,33 @@
+# SpockOSphere .gitignore
+# v0.1.0-pre-course-baseline
+
+# ── Private project governance (never publish) ────────────────────────────────
+../_ProjectBrain/
+
+# ── Chat content (all team members) ──────────────────────────────────────────
+Team_Chats/ChatGPT/*
+Team_Chats/Claude/*
+Team_Chats/Gemini/*
+Team_Chats/Grok/*
+!Team_Chats/ChatGPT/.gitkeep
+!Team_Chats/Claude/.gitkeep
+!Team_Chats/Gemini/.gitkeep
+!Team_Chats/Grok/.gitkeep
+
+# ── Operational artifacts (private by default) ────────────────────────────────
+**/50_CHATS/
+**/60_COMM/
+**/90_SOURCE_DOCUMENTS/
+
+# ── Cleanup and maintenance artifacts ────────────────────────────────────────
+cleanup_log_*.txt
+tree.out
+
+# ── OS and editor noise ───────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
